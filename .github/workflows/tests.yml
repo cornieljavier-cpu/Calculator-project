@@ -7,7 +7,7 @@ jobs:
      runs-on: ubuntu-latest
      steps:
        - uses: actions/checkout@v6
-       - uses: actions/setup-pythonV6
+       - uses: actions/setup-python@V6
          with:
            python-version: '3.12'
        - run: python test_calculator.py    
